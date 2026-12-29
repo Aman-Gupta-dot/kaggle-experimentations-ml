@@ -10,3 +10,12 @@ venv/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# CatBoost generated files
+catboost_info/
+catboost_info/**
+*.cd
+
+
+# Kaggle datasets
+/Employee-Attrition/datasets/
